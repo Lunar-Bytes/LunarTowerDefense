@@ -1,0 +1,17 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "devkitPro MSYS2": {
+            "path": "D:\\devkitPro\\msys2\\bin\\bash.exe",
+            "args": ["--login", "-i"],
+            "env": {
+                "CHERE_INVOKING": "1",
+                "MSYSTEM": "MSYS",
+                "DEVKITPRO": "/d/devkitPro",
+                "DEVKITARM": "/d/devkitPro/devkitARM",
+                "DEVKITA64": "/d/devkitPro/devkitA64",
+                "PATH": "/d/devkitPro/devkitA64/bin:/d/devkitPro/tools/bin:/usr/bin:/bin"
+            }
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "devkitPro MSYS2"
+}
