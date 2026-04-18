@@ -1,33 +1,53 @@
-# 🌕 Lunar Tower Defense
+# Lunar Tower Defense (Switch Homebrew)
 
-[![Platform: Nintendo Switch](https://img.shields.io/badge/Platform-Nintendo_Switch-red.svg)](#)
-[![Genre: Strategy / Tower Defense](https://img.shields.io/badge/Genre-Strategy%20%2F%20Tower%20Defense-blue.svg)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-**Lunar Tower Defense** is a high-octane, strategic tower defense game developed specifically for the Nintendo Switch. Set in a futuristic lunar colony, players must defend humanity's last bastion against waves of cosmic invaders using advanced lunar technology, gravity-defying traps, and orbital strikes.
-
----
+A fast-paced, grid-based Tower Defense game built for the Nintendo Switch using **C++**, **SDL2**, and **libnx**. 
 
 ## 🚀 Features
+* **Performance Optimized:** Capped at 60 FPS with smooth input handling.
+* **Dynamic Wave System:** Enemies scale in health and quantity as the game progresses.
+* **Economy System:** Earn money by defeating enemies, spend it on towers or upgrades, and sell towers for an 80% refund.
+* **Upgrade Menu:** A dedicated "Pause" state to boost tower damage and range.
+* **Visual Feedback:** Projectile-based combat (bullets), enemy health bars, and a persistent HUD.
+* **Switch Specific Controls:** Native support for Joy-Cons and Pro Controllers, including "Hold-to-Scroll" grid navigation.
 
-- **Dynamic Gravity Mechanics:** Use the moon's low gravity to launch enemies into space or manipulate projectile trajectories.
-- **Switch Optimized Controls:** Seamlessly switch between Handheld touch controls and docked Pro Controller support.
-- **Tech Tree Progression:** Unlock over 40+ upgrades across four distinct lunar factions.
-- **Local Co-op:** Defend the base with a friend using dual Joy-Con support.
-- **Vibrant Neo-Space Aesthetic:** High-fidelity 60FPS visuals designed for the Switch's unique hardware profile.
+## 🎮 Controls
 
----
+### Play State
+| Button | Action |
+| :--- | :--- |
+| **D-Pad / Left Stick** | Move Grid Cursor (Hold to scroll quickly) |
+| **A** | Buy/Place selected Tower |
+| **Y** | Sell Tower under cursor (80% refund) |
+| **X** | Start Next Wave |
+| **B** | Open Upgrade Menu |
+| **+ / -** | Cycle through Tower Hotbar |
 
-## 🎮 Gameplay
+### Upgrade Menu (B to Open)
+| Button | Action |
+| :--- | :--- |
+| **+** | Upgrade Tower under cursor |
+| **B** | Close Menu / Cancel |
 
-In *Lunar Tower Defense*, you are the Commander of the Moon’s Outpost 42. Resources (Helium-3) are scarce. You must strategically place towers on hexagonal lunar tiles to create "kill zones."
+## 🛠️ Tower Types
+1.  **Blue (Basic):** Balanced damage and speed.
+2.  **Red (Sniper):** High damage, long range, slow fire rate.
+3.  **Purple (Rapid):** Low damage but extremely fast firing.
+4.  **Gold (Heavy):** Massive damage and AOE-style impact.
 
-### Core Units
-- **Pulse Laser:** High fire rate, low damage. Best for swarms.
-- **Mass Driver:** Heavy kinetic slugs that knock enemies back.
-- **Cryo-Stasis Chamber:** Slows enemies by freezing their propulsion systems.
-- **The Solar Beam:** A massive orbital strike (Ultimate Ability).
+## 📦 Building from Source
+Ensure you have **devkitPro** and the **Switch-SDL2** libraries installed.
 
----
+1.  Clone the repository.
+2.  Run the provided build script:
+    ```bash
+    ./build.sh
+    ```
+3.  Load the resulting `.nro` file onto your Switch via Homebrew Menu or run in **Ryujinx/yuzu**.
 
-Note: This game is a fan-project/independent title and is not affiliated with Nintendo Co., Ltd.
+## 📝 Project Structure
+* `src/main.cpp`: The core game engine, logic, and rendering loop.
+* `Makefile`: Build instructions for the devkitA64 toolchain.
+* `build.sh`: Convenient script for cleaning and compiling.
+
+## ⚖️ License
+This project is open-source and intended for educational/homebrew use.
